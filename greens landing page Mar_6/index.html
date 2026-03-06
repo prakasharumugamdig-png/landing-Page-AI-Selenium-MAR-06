@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-Powered Selenium Automation Testing | Greens Technologies OMR</title>
+<meta name="description" content="Master AI-Powered Selenium Automation in Just 20 Days. Advanced automation training for manual testers. Special batch fee ₹20,000. Limited seats.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LEAD GATE OVERLAY -->
+<div id="leadGate" class="lead-gate-overlay">
+  <div class="lead-gate-modal">
+    <div class="modal-header">
+      <img src="https://greenstechnologiesomr.com/logo.png" alt="Greens Technologies" class="modal-logo" onerror="this.style.display='none'">
+      <div class="modal-badge">🔒 Exclusive Course Access</div>
+    </div>
+    <h2 class="modal-title">Unlock Full Course Details & Student Success Stories</h2>
+    <p class="modal-sub">Enter your details to access the complete AI Selenium Automation program information.</p>
+    <form id="leadForm" class="lead-form" onsubmit="handleFormSubmit(event)">
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" id="fname" name="name" placeholder="Your full name" required>
+      </div>
+      <div class="form-group">
+        <label>Phone Number *</label>
+        <input type="tel" id="fphone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+      </div>
+      <div class="form-group">
+        <label>Email Address *</label>
+        <input type="email" id="femail" name="email" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group">
+        <label>Testing Experience *</label>
+        <select id="fexp" name="experience" required>
+          <option value="">Select your experience level</option>
+          <option value="0-1 years">0–1 Years (Fresher / Beginner)</option>
+          <option value="1-3 years">1–3 Years (Manual Tester)</option>
+          <option value="3-5 years">3–5 Years (Senior Manual Tester)</option>
+          <option value="5+ years">5+ Years (Looking to Upskill)</option>
+        </select>
+      </div>
+      <div id="formError" class="form-error" style="display:none;"></div>
+      <button type="submit" id="submitBtn" class="btn-unlock">
+        <span id="btnText">🔓 Unlock Course Details</span>
+        <span id="btnLoader" style="display:none;">Submitting...</span>
+      </button>
+      <p class="form-privacy">🔐 100% Private. No spam. We respect your data.</p>
+    </form>
+  </div>
+</div>
+
+<!-- BLURRED CONTENT WRAPPER -->
+<div id="pageContent" class="page-content blurred">
+
+<!-- STICKY NAV -->
+<header class="sticky-nav">
+  <div class="nav-inner">
+    <img src="https://greenstechnologiesomr.com/logo.png" alt="Greens Technologies" class="nav-logo" onerror="this.style.display='none'">
+    <div class="nav-right">
+      <a href="tel:9042243350" class="nav-phone">📞 90422 43350</a>
+      <a href="#applyNow" class="btn-nav-cta">Apply Now</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero-section">
+  <div class="hero-bg-overlay"></div>
+  <div class="container">
+    <div class="hero-badge">🚀 AI-Powered Testing Program · OMR Chennai</div>
+    <h1 class="hero-headline">Master AI-Powered Selenium Automation in Just <span class="highlight">20 Days</span></h1>
+    <p class="hero-sub">An advanced automation training program designed for manual testers who want to upgrade their skills using modern <strong>AI-assisted testing tools</strong>.</p>
+    <div class="hero-price-box">
+      <div class="price-regular">Regular Program Fee <s>₹49,999</s></div>
+      <div class="price-special">Special Batch Fee <strong>₹20,000</strong></div>
+      <div class="price-save">You Save ₹29,999 🎉</div>
+    </div>
+    <div class="hero-trust">
+      <span>⏰ Limited Seats Available</span>
+      <span>📅 Next Batch: March 20</span>
+      <span>📍 OMR Chennai</span>
+    </div>
+    <div id="applyNow" class="hero-cta-wrap">
+      <a href="#offerSection" class="btn-primary-hero">Apply for Next Batch →</a>
+      <a href="tel:9042243350" class="btn-secondary-hero">📞 Call to Enquire</a>
+    </div>
+    <div class="hero-logos">
+      <span>Trusted & Accredited By:</span>
+      <div class="logo-row">
+        <span class="trust-badge">NASSCOM Accredited</span>
+        <span class="trust-badge">NSDC Partner</span>
+        <span class="trust-badge">ISO 9001:2005</span>
+        <span class="trust-badge">50K+ Students</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INDUSTRY SHIFT ===== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-label">The Industry Is Changing</div>
+    <h2 class="section-title">AI Is Reshaping QA—Are You Ready?</h2>
+    <p class="section-desc">Modern QA teams are no longer satisfied with basic click-and-check automation. Companies are now expecting AI-augmented testers who can build intelligent, self-healing test suites that predict failures before they happen.</p>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-num">73%</div><div class="stat-label">of companies plan to adopt AI testing tools by 2026</div></div>
+      <div class="stat-card"><div class="stat-num">2.5x</div><div class="stat-label">higher salary for automation testers vs manual testers</div></div>
+      <div class="stat-card"><div class="stat-num">40%</div><div class="stat-label">of manual testing jobs will be automated without upskilling</div></div>
+      <div class="stat-card"><div class="stat-num">10,000+</div><div class="stat-label">AI automation tester job openings in India right now</div></div>
+    </div>
+    <div class="shift-cards">
+      <div class="shift-card old"><div class="shift-tag old-tag">❌ Old QA</div><ul><li>Manual click testing</li><li>Static test scripts</li><li>Brittle locators</li><li>Slow feedback cycles</li><li>Low salaries</li></ul></div>
+      <div class="shift-arrow">→</div>
+      <div class="shift-card new"><div class="shift-tag new-tag">✅ AI-Powered QA</div><ul><li>AI-assisted automation</li><li>Self-healing scripts</li><li>Smart locator generation</li><li>Instant AI feedback</li><li>Premium packages</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROBLEM SECTION ===== -->
+<section class="section-dark">
+  <div class="container">
+    <div class="section-label light">The Manual Tester's Dilemma</div>
+    <h2 class="section-title light">Why Most Manual Testers Struggle to Break Into Automation</h2>
+    <div class="problems-grid">
+      <div class="problem-card"><div class="problem-icon">😰</div><h3>Coding Overwhelm</h3><p>You open a Selenium tutorial and instantly feel lost in Java syntax, Maven configs, and TestNG annotations — and give up before writing a single test.</p></div>
+      <div class="problem-card"><div class="problem-icon">📚</div><h3>Wrong Learning Path</h3><p>Most online courses teach outdated Selenium 3 without AI integration, leaving you with skills that don't match what companies are hiring for today.</p></div>
+      <div class="problem-card"><div class="problem-icon">🏢</div><h3>No Real Projects</h3><p>Without hands-on project experience, your resume looks empty and interviewers dismiss your self-taught automation skills immediately.</p></div>
+      <div class="problem-card"><div class="problem-icon">⏳</div><h3>Time Pressure</h3><p>You are juggling a full-time job, family responsibilities, and trying to learn — traditional 6-month programs simply don't fit your schedule.</p></div>
+      <div class="problem-card"><div class="problem-icon">🤖</div><h3>Missing AI Skills</h3><p>Even if you know basic Selenium, you lack the AI-assisted prompting, GenAI testing, and self-healing script skills that modern JDs require.</p></div>
+      <div class="problem-card"><div class="problem-icon">💬</div><h3>Interview Fear</h3><p>Technical rounds feel intimidating without a structured curriculum, mock interviews, and a mentor to guide your preparation.</p></div>
+    </div>
+    <div class="problem-callout">If any of these sound familiar — our AI Selenium Automation program was built specifically for you.</div>
+  </div>
+</section>
+
+<!-- ===== COURSE INTRODUCTION ===== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-label">The Solution</div>
+    <h2 class="section-title">Introducing the AI Selenium Automation Accelerator</h2>
+    <p class="section-desc">A focused 20-day intensive program that combines <strong>industry-standard Selenium WebDriver</strong> with cutting-edge <strong>AI/GenAI testing techniques</strong> — delivered by expert trainers at Greens Technologies OMR Chennai.</p>
+    <div class="intro-cards">
+      <div class="intro-card"><span class="intro-icon">🎯</span><h4>Purpose-Built for Manual Testers</h4><p>Zero assumption of prior coding knowledge. We start from the right place and accelerate fast.</p></div>
+      <div class="intro-card"><span class="intro-icon">🤖</span><h4>AI-First Curriculum</h4><p>Learn Prompt Engineering, Self-Healing Scripts, Visual AI Testing, and Flaky Test Prediction — skills companies are hiring for right now.</p></div>
+      <div class="intro-card"><span class="intro-icon">💼</span><h4>Real-World Projects</h4><p>Build an automation portfolio with 3 live projects that you can demo in your next interview.</p></div>
+      <div class="intro-card"><span class="intro-icon">🏆</span><h4>Placement Support</h4><p>Resume building, mock interviews, and direct referrals to our 500+ hiring partner companies.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COURSE HIGHLIGHTS ===== -->
+<section class="section-green">
+  <div class="container">
+    <div class="section-label light">What You'll Master</div>
+    <h2 class="section-title light">Course Highlights</h2>
+    <div class="highlights-grid">
+      <div class="highlight-item"><span class="hi">🧠</span><div><strong>AI & GenAI Foundations</strong><p>Understand how AI transforms software testing workflows and integrates with automation frameworks.</p></div></div>
+      <div class="highlight-item"><span class="hi">🔄</span><div><strong>Self-Healing Test Scripts</strong><p>Build scripts that automatically adapt when UI elements change — eliminating brittle test maintenance.</p></div></div>
+      <div class="highlight-item"><span class="hi">🎯</span><div><strong>Smart Locator Generation</strong><p>Use AI tools to automatically generate robust, reliable locators instead of manually hunting for XPaths.</p></div></div>
+      <div class="highlight-item"><span class="hi">👁️</span><div><strong>Visual AI Testing</strong><p>Implement pixel-perfect visual regression testing using AI-powered comparison tools.</p></div></div>
+      <div class="highlight-item"><span class="hi">📊</span><div><strong>Flaky Test Prediction</strong><p>Apply AI models to identify and fix unstable tests before they waste your team's precious CI time.</p></div></div>
+      <div class="highlight-item"><span class="hi">💬</span><div><strong>Prompt Engineering for Testers</strong><p>Master ChatGPT and Claude prompts to generate test cases, review code, and debug failures 10x faster.</p></div></div>
+      <div class="highlight-item"><span class="hi">🦙</span><div><strong>Ollama for Local AI</strong><p>Run powerful open-source AI models locally for privacy-first test automation without cloud dependencies.</p></div></div>
+      <div class="highlight-item"><span class="hi">🚀</span><div><strong>Real-Time Automation Projects</strong><p>Complete 3 end-to-end projects on e-commerce, banking, and healthcare applications for your portfolio.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CURRICULUM ===== -->
+<section class="section-light" id="curriculum">
+  <div class="container">
+    <div class="section-label">Curriculum</div>
+    <h2 class="section-title">Complete Course Curriculum</h2>
+    <p class="section-desc">A structured 20-day intensive covering everything from Selenium fundamentals to advanced AI-powered automation techniques.</p>
+    <div class="curriculum-grid">
+      <div class="module-card"><div class="module-num">Module 1</div><h3>Java & Selenium Foundations</h3><ul><li>Java essentials for testers (OOP, Collections)</li><li>Selenium WebDriver 4 setup & configuration</li><li>Browser drivers, waits, and basic interactions</li><li>Page Object Model (POM) design pattern</li></ul></div>
+      <div class="module-card"><div class="module-num">Module 2</div><h3>TestNG & Framework Building</h3><ul><li>TestNG annotations, parameterization, listeners</li><li>Data-driven testing with Excel & JSON</li><li>Maven project structure & dependency management</li><li>Reporting with Extent Reports & Allure</li></ul></div>
+      <div class="module-card"><div class="module-num">Module 3</div><h3>AI Foundations for Testers</h3><ul><li>Introduction to AI/ML concepts in QA</li><li>GenAI tools landscape (ChatGPT, Claude, Gemini)</li><li>Prompt Engineering masterclass for test automation</li><li>AI-assisted test case generation workflows</li></ul></div>
+      <div class="module-card"><div class="module-num">Module 4</div><h3>Self-Healing & Smart Locators</h3><ul><li>Self-healing Selenium with Healenium integration</li><li>AI-powered locator generation strategies</li><li>Dynamic element handling techniques</li><li>Flaky test identification and prevention</li></ul></div>
+      <div class="module-card"><div class="module-num">Module 5</div><h3>Visual AI Testing</h3><ul><li>Visual regression testing concepts</li><li>Applitools Eyes integration with Selenium</li><li>AI-powered screenshot comparison</li><li>Cross-browser visual consistency testing</li></ul></div>
+      <div class="module-card"><div class="module-num">Module 6</div><h3>Local AI with Ollama</h3><ul><li>Setting up Ollama for local AI inference</li><li>Integrating LLMs into test automation scripts</li><li>Privacy-first AI testing for enterprise projects</li><li>Custom AI agents for test generation</li></ul></div>
+      <div class="module-card"><div class="module-num">Module 7</div><h3>CI/CD & Real Projects</h3><ul><li>Jenkins & GitHub Actions CI/CD pipelines</li><li>Docker for consistent test environments</li><li>Project 1: E-Commerce automation suite</li><li>Project 2: Banking portal automation</li></ul></div>
+      <div class="module-card"><div class="module-num">Module 8</div><h3>Interview Prep & Placement</h3><ul><li>Resume writing for automation roles</li><li>Top 100 Selenium + AI interview Q&A</li><li>Mock technical interviews with feedback</li><li>Direct referrals to hiring partners</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section-dark" id="testimonials">
+  <div class="container">
+    <div class="section-label light">Student Success Stories</div>
+    <h2 class="section-title light">Real Students. Real Results. Real Salaries.</h2>
+    <p class="section-desc light">Join 50,000+ students who transformed their careers at Greens Technologies.</p>
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial-track" id="testimonialTrack">
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/5bTrjGZxj3c/mqdefault.jpg" alt="Vignesh" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Vignesh&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Greens Technologies transformed my career. The hands-on training and placement support helped me land my first software job with confidence."</p>
+          <div class="test-name">Vignesh</div>
+          <div class="test-role">Software Engineer · BCA</div>
+          <div class="test-salary">First Salary: ₹2.4 LPA · Passed Out 2025</div>
+          <a href="https://youtube.com/shorts/5bTrjGZxj3c" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/s1aYdpcxFAw/mqdefault.jpg" alt="Hemalatha" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Hemalatha&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"The QA automation training at Greens was structured and practical. I went from manual testing to a full QA Engineer role in just months."</p>
+          <div class="test-name">Hemalatha</div>
+          <div class="test-role">QA Engineer · BE CSE</div>
+          <div class="test-salary">First Salary: ₹3 LPA · Passed Out 2024</div>
+          <a href="https://youtube.com/shorts/s1aYdpcxFAw" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/Yu4h3I0XCDQ/mqdefault.jpg" alt="Emimal" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Emimal&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"I started with zero automation knowledge. After the Selenium course at Greens, I became an Automation Tester with a great package."</p>
+          <div class="test-name">Emimal</div>
+          <div class="test-role">Automation Tester · BCA</div>
+          <div class="test-salary">First Salary: ₹4.2 LPA · Passed Out 2025</div>
+          <a href="https://youtube.com/shorts/Yu4h3I0XCDQ" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/hVXDb6Mqw2o/mqdefault.jpg" alt="Dharshini" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Dharshini&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Great trainers, excellent study material, and real project experience. Greens Technologies is the best place to start your testing career."</p>
+          <div class="test-name">Dharshini</div>
+          <div class="test-role">Test Engineer · BE CSE</div>
+          <div class="test-salary">First Salary: ₹1.8 LPA · Passed Out 2023</div>
+          <a href="https://youtube.com/shorts/hVXDb6Mqw2o" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/epSyH1UzjIM/mqdefault.jpg" alt="Deepika" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Deepika&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"The structured curriculum and mock interviews prepared me completely. I cleared the QA Engineer round in my first attempt!"</p>
+          <div class="test-name">Deepika</div>
+          <div class="test-role">QA Engineer · BE CSE</div>
+          <div class="test-salary">First Salary: ₹4 LPA · Passed Out 2024</div>
+          <a href="https://youtube.com/shorts/epSyH1UzjIM" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/zuxJeKl-LNc/mqdefault.jpg" alt="Pragadeeshwaran" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Pragadeeshwaran&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Joining Greens was one of the best decisions I've made. The AI tools and real project exposure gave me a huge edge in interviews."</p>
+          <div class="test-name">Pragadeeshwaran</div>
+          <div class="test-role">IT Engineer · BE IT</div>
+          <div class="test-salary">First Salary: ₹4.5 LPA · Passed Out 2024</div>
+          <a href="https://youtube.com/shorts/zuxJeKl-LNc" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/BpoSr8A5TJU/mqdefault.jpg" alt="Soniya" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Soniya&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Even coming from a non-IT background, the trainers at Greens made everything clear. I'm now working as a developer with ₹4 LPA."</p>
+          <div class="test-name">Soniya</div>
+          <div class="test-role">Biotech Developer · MSC Biotech</div>
+          <div class="test-salary">First Salary: ₹4 LPA · Passed Out 2024</div>
+          <a href="https://youtube.com/shorts/BpoSr8A5TJU" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/_8s9835xDfQ/mqdefault.jpg" alt="Somasundaram" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Somasundaram&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"The senior trainer's industry experience and the practical assignments made this course completely worth it. Highly recommended!"</p>
+          <div class="test-name">Somasundaram</div>
+          <div class="test-role">Senior IT Engineer · B.tech IT</div>
+          <div class="test-salary">First Salary: ₹4.8 LPA · Passed Out 2024</div>
+          <a href="https://youtube.com/shorts/_8s9835xDfQ" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://img.youtube.com/vi/sEOnMS50iAw/mqdefault.jpg" alt="Abinaya" class="testimonial-photo" onerror="this.src='https://ui-avatars.com/api/?name=Abinaya&background=2d5a50&color=fff&size=80'">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Greens gave me the confidence and skills to handle any software development interview. The placement team was incredibly supportive."</p>
+          <div class="test-name">Abinaya</div>
+          <div class="test-role">Software Developer · BE CSE</div>
+          <div class="test-salary">First Salary: ₹4 LPA · Passed Out 2024</div>
+          <a href="https://youtube.com/shorts/sEOnMS50iAw" target="_blank" class="test-watch">▶ Watch Story</a>
+        </div>
+
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn" id="prevBtn" onclick="slide(-1)">&#8592;</button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="slider-btn" id="nextBtn" onclick="slide(1)">&#8594;</button>
+    </div>
+    <div class="test-stats">
+      <div class="ts"><strong>2L+</strong><span>Students Trained</span></div>
+      <div class="ts"><strong>4.8 LPA</strong><span>Average Salary</span></div>
+      <div class="ts"><strong>95%+</strong><span>Placement Rate</span></div>
+      <div class="ts"><strong>2 Months</strong><span>Average Placement</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE ===== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-label">Why Greens</div>
+    <h2 class="section-title">Why 50,000+ Students Choose Greens Technologies</h2>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon">🏅</div><h3>20+ Years of Excellence</h3><p>Founded with a vision to bridge the industry-academia gap, Greens Technologies has been placing students consistently for over two decades.</p></div>
+      <div class="why-card"><div class="why-icon">👨‍🏫</div><h3>Industry Expert Trainers</h3><p>Learn from trainers with 8–15 years of live project experience at MNC companies — not just theorists.</p></div>
+      <div class="why-card"><div class="why-icon">🏢</div><h3>22 Branches Across Chennai</h3><p>Chennai's largest IT training network with 22 branches including OMR, Adyar, Anna Nagar, Velachery, and more.</p></div>
+      <div class="why-card"><div class="why-icon">💼</div><h3>500+ Hiring Partners</h3><p>Direct referrals to TCS, Accenture, Capgemini, Zoho, IBM, HCL, and 500+ hiring companies across India.</p></div>
+      <div class="why-card"><div class="why-icon">📜</div><h3>NASSCOM Accredited & ISO Certified</h3><p>Our programs are recognized by NASSCOM, NSDC, and ISO 9001:2005 — giving your certificate real industry weight.</p></div>
+      <div class="why-card"><div class="why-icon">🛠️</div><h3>100% Hands-On Training</h3><p>Every class includes live coding, real browser automation, and project work — not just slide presentations.</p></div>
+      <div class="why-card"><div class="why-icon">🎓</div><h3>Lifetime Learning Access</h3><p>Re-attend any batch at no cost. Access recorded sessions, updated material, and alumni networking forever.</p></div>
+      <div class="why-card"><div class="why-icon">📞</div><h3>Dedicated Placement Cell</h3><p>A full-time placement team that works to get you hired — with resume reviews, mock interviews, and direct company referrals.</p></div>
+    </div>
+    <div class="company-logos">
+      <p>Our Students Are Placed At:</p>
+      <div class="companies">
+        <span>TCS</span><span>Accenture</span><span>Capgemini</span><span>IBM</span>
+        <span>Zoho</span><span>HCL</span><span>CTS</span><span>CGI</span>
+        <span>Amazon</span><span>Oracle</span><span>Google</span><span>HP</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFER / PRICING ===== -->
+<section class="section-offer" id="offerSection">
+  <div class="container">
+    <div class="section-label light">Limited Time Offer</div>
+    <h2 class="section-title light">Secure Your Seat — Before Prices Go Up</h2>
+    <div class="offer-card">
+      <div class="offer-badge">🔥 Special March Batch</div>
+      <div class="offer-course-name">AI-Powered Selenium Automation Accelerator</div>
+      <div class="offer-price-wrap">
+        <div class="offer-original">Regular Fee: <s>₹49,999</s></div>
+        <div class="offer-special">Special Enrollment Fee</div>
+        <div class="offer-amount">₹20,000</div>
+        <div class="offer-saving">You Save ₹29,999 (60% OFF)</div>
+      </div>
+      <ul class="offer-includes">
+        <li>✅ 20-Day Intensive Live Training</li>
+        <li>✅ AI & GenAI Testing Modules</li>
+        <li>✅ Self-Healing Script Implementation</li>
+        <li>✅ 3 Real-World Automation Projects</li>
+        <li>✅ Interview Preparation & Mock Rounds</li>
+        <li>✅ Resume Review & LinkedIn Optimization</li>
+        <li>✅ Direct Placement Support</li>
+        <li>✅ Lifetime Batch Repeat Access</li>
+        <li>✅ NASSCOM-Recognized Certificate</li>
+      </ul>
+      <div class="offer-urgency">⏰ Only <strong>12 Seats Left</strong> for the March 20 Batch. Enroll Today!</div>
+      <div class="offer-batch-info">📅 Next Batch: <strong>March 20, 2026</strong> &nbsp;|&nbsp; 📍 Location: <strong>OMR Chennai</strong> &nbsp;|&nbsp; ⏱️ Duration: <strong>20 Days</strong></div>
+      <a href="tel:9042243350" class="btn-offer-cta">📞 Call to Enroll Now — 90422 43350</a>
+      <a href="https://wa.me/919042243350?text=Hi%2C%20I%20want%20to%20enroll%20in%20the%20AI%20Selenium%20Automation%20batch%20starting%20March%2020" target="_blank" class="btn-offer-wa">💬 WhatsApp to Reserve Your Seat</a>
+      <p class="offer-note">Installment options available. Contact us for details.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="https://greenstechnologiesomr.com/logo.png" alt="Greens Technologies" class="footer-logo" onerror="this.style.display='none'">
+        <p>Chennai's Premier IT Training Institute. NASSCOM Accredited · ISO 9001:2005 · 50K+ Students Placed.</p>
+        <div class="footer-contact">
+          <a href="tel:9042243350">📞 90422 43350</a>
+          <a href="tel:9042243350">📞 90422 43350 (HR)</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#curriculum">Course Curriculum</a>
+        <a href="#testimonials">Student Stories</a>
+        <a href="#offerSection">Pricing & Enrollment</a>
+        <a href="https://greenstechnologiesomr.com" target="_blank">Main Website</a>
+      </div>
+      <div class="footer-address">
+        <h4>OMR Branch</h4>
+        <p>Greens Technologies<br>OMR, Chennai<br>Tamil Nadu, India</p>
+        <p class="footer-hours">Mon – Sat: 9 AM – 8 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Greens Technologies. All rights reserved.</p>
+      <p>This page is a special enrollment offer. Seats are strictly limited.</p>
+    </div>
+  </div>
+</footer>
+
+</div><!-- end pageContent -->
+
+<script src="script.js"></script>
+</body>
+</html>
